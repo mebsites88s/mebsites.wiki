@@ -1,4 +1,4 @@
-![mebsites digital agency logo](https://f9h3u8r6.stackpathcdn.com/wp-content/uploads/2018/07/mebsites-agency-bubbles-600x264.jpg)
+![mebsites digital agency logo](https://mebsites.com/wp-content/uploads/2018/07/mebsites-agency-bubbles-600x264.jpg)
 
 # Mebsites Wiki
 
