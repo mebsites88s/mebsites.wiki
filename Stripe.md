@@ -1,0 +1,1 @@
+Stripe credit card testing numbers [https://stripe.com/docs/testing](https://stripe.com/docs/testing)
